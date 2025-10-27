@@ -1,0 +1,16 @@
+Project Notes
+==============
+This project is an HTML, CSS, and Bootstrap-based website.
+It was initiated by Shakthi and developed by Chandra.
+
+Project started: 01-Oct-2025
+
+Project completed: 02-Oct-2025
+
+Changes reviewed and fixed: 03-Oct-2025
+
+The website is hosted on Netlify: https://netlify.app/
+
+final host link
+================
+1. https://beamish-madeleine-d70577.netlify.app/
